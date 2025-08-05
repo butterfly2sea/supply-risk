@@ -1,0 +1,60 @@
+@import url('./border.css');
+@import url('./color.css');
+@import url('./flex.css');
+@import url('./margin.css');
+@import url('./padding.css');
+@import url('./font.css');
+
+.pointer {
+  cursor: pointer;
+}
+
+.overflow_hidden {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.overflow_auto {
+  overflow: auto !important;
+}
+
+.height_100 {
+  height: 100%;
+}
+
+.width_100 {
+  width: 100%;
+}
+
+.border-box {
+  box-sizing: border-box;
+}
+
+.text_align_c {
+  text-align: center;
+}
+
+.opacity_0 {
+  opacity: 0;
+}
+
+.zIndex-1 {
+  z-index: -1;
+}
+
+.p-r {
+  position: relative;
+}
+
+.p-a {
+  position: absolute;
+}
+
+/*
+  事件失效
+  适用大面积的点击/聚焦
+ */
+.no_event {
+  pointer-events: none;
+}
